@@ -6,7 +6,7 @@ Features:
 - REST API using Flask
 - Context-based responses
 
-Author: Rathesh.R
+Author: Aathmika L U
 """
 
 import random
